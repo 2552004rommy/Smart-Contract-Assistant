@@ -1,0 +1,32 @@
+==================================================
+SMART CONTRACT ASSISTANT - EVALUATION REPORT
+==================================================
+
+Total questions tested: 6
+Average response time: 13.32s
+Min response time: 9.88s
+Max response time: 24.88s
+Standard deviation: 5.27s
+
+--------------------------------------------------
+DETAILED RESULTS:
+--------------------------------------------------
+
+Q: What is the problem with long sentences in machine translation?
+  ⏱️  Avg: 24.88s (Min: 24.88s, Max: 24.88s)
+
+Q: How does attention mechanism work?
+  ⏱️  Avg: 12.88s (Min: 12.88s, Max: 12.88s)
+
+Q: What is Bahdanau's contribution to attention?
+  ⏱️  Avg: 9.96s (Min: 9.96s, Max: 9.96s)
+
+Q: Explain soft attention vs hard attention
+  ⏱️  Avg: 9.88s (Min: 9.88s, Max: 9.88s)
+
+Q: What similarity measures are used in attention?
+  ⏱️  Avg: 11.38s (Min: 11.38s, Max: 11.38s)
+
+Q: How does bidirectional RNN help?
+  ⏱️  Avg: 10.92s (Min: 10.92s, Max: 10.92s)
+

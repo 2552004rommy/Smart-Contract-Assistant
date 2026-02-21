@@ -1,0 +1,54 @@
+[
+  {
+    "role": "user",
+    "metadata": null,
+    "content": [
+      {
+        "text": "What is the problem with long sentences?",
+        "type": "text"
+      }
+    ],
+    "options": null
+  },
+  {
+    "role": "assistant",
+    "metadata": null,
+    "content": [
+      {
+        "text": "fixed-length vector lacks sufficient capacity to capture all relevant information for long sentences\n\n📚 **Sources:**\n\n**Source 1:** Introduction to Attention • Performance evaluation Today’s Topics • Motivation: machine neural translation for long sentences • Encoder • Decoder: att...\n\n**Source 2:** is common, there are exceptions (e.g., order of adjectives and nouns can differ) Bahdanau et al. Neural Machine Translation by Jointly Learning to Ali...",
+        "type": "text"
+      }
+    ],
+    "options": null
+  },
+  {
+    "role": "user",
+    "metadata": null,
+    "content": [
+      {
+        "text": "How does attention work?",
+        "type": "text"
+      }
+    ],
+    "options": null
+  },
+  {
+    "role": "assistant",
+    "metadata": null,
+    "content": [
+      {
+        "text": "The decoder decides which inputs are needed for prediction at each time step with “soft attention”, which results in a weighted combination of the input.\n\n📚 **Sources:**\n\n**Source 1:** attention weights and context vector - decoder’s output word at the previous time step https://towardsdatascience.com/attn-illustrated-attention-5ec4a...\n\n**Source 2:** Introduction to Attention • Performance evaluation Today’s Topics • Motivation: machine neural translation for long sentences • Encoder • Decoder: att...",
+        "type": "text"
+      }
+    ],
+    "options": null
+  },
+  {
+    "role": "user",
+    "content": "What is Bahdanau contribution?"
+  },
+  {
+    "role": "assistant",
+    "content": "Bahdanau’s method encodes input with a bidirectional GRU.\n\n📚 **Sources:**\n\n**Source 1:** is common, there are exceptions (e.g., order of adjectives and nouns can differ) Bahdanau et al. Neural Machine Translation by Jointly Learning to Ali...\n\n**Source 2:** hidden states (typically) are concatenated into a hidden state What are disadvantages of a bi-directional RNN compared to a single RNN? https://toward..."
+  }
+]
